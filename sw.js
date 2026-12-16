@@ -1,4 +1,4 @@
-const key='disciplina-home-planner-v2'
+const key='disciplina-home-planner-v3'
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(key)
  await c.addAll(['./','./icon.png','./manifest.webmanifest'].map(path=>new Request(path,{cache:'reload'})))
